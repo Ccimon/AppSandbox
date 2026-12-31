@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<device-admin xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-policies>
+        <!-- 沙箱管理器不需要苛刻的管理策略；最小声明即可 -->
+        <force-lock />
+    </uses-policies>
+</device-admin>

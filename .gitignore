@@ -1,0 +1,10 @@
+# 工具链（约 860MB，可由 fetch_tools.py 重新下载）
+tools/dl/
+tools/ext/
+# 构建中间产物与验证截图
+app/out/
+# 本地 APK 产物（正式发布走 GitHub Releases）
+AppSandbox_v*.apk
+# 杂项
+__pycache__/
+*.log

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">应用沙箱</string>
+    <string name="setup_title">安装引导（主空间）</string>
+    <string name="manage_title">沙箱管理</string>
+    <string name="netcut_on">已开启 · 沙箱内所有应用无法联网</string>
+    <string name="netcut_off">未开启 · 沙箱应用可正常联网</string>
+    <string name="install_apk">安装 APK 到沙箱…</string>
+    <string name="freeze_all">一键冻结全部应用</string>
+    <string name="show_hidden">查看已冻结</string>
+    <string name="show_all">返回全部应用</string>
+    <string name="freeze">冻结</string>
+    <string name="unfreeze">解冻</string>
+    <string name="uninstall">卸载</string>
+    <string name="grant_net">放行</string>
+    <string name="copy_cmds">复制安装命令</string>
+    <string name="open_sandbox">打开沙箱管理</string>
+    <string name="check_state">检测沙箱状态</string>
+</resources>
